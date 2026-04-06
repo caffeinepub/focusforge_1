@@ -1,0 +1,76 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+    --background: 0.12 0.01 240;
+    --foreground: 0.96 0.005 220;
+    --card: 0.16 0.015 230;
+    --card-foreground: 0.96 0.005 220;
+    --popover: 0.18 0.018 230;
+    --popover-foreground: 0.96 0.005 220;
+    --primary: 0.82 0.18 195;
+    --primary-foreground: 0.1 0.02 230;
+    --secondary: 0.2 0.02 230;
+    --secondary-foreground: 0.96 0.005 220;
+    --muted: 0.2 0.015 230;
+    --muted-foreground: 0.65 0.01 220;
+    --accent: 0.82 0.18 195;
+    --accent-foreground: 0.1 0.02 230;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.28 0.02 230;
+    --input: 0.22 0.02 230;
+    --ring: 0.82 0.18 195;
+    --chart-1: 0.82 0.18 195;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.16 0.015 230;
+    --sidebar-foreground: 0.96 0.005 220;
+    --sidebar-primary: 0.82 0.18 195;
+    --sidebar-primary-foreground: 0.1 0.02 230;
+    --sidebar-accent: 0.2 0.02 230;
+    --sidebar-accent-foreground: 0.96 0.005 220;
+    --sidebar-border: 0.28 0.02 230;
+    --sidebar-ring: 0.82 0.18 195;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer utilities {
+  .glow-cyan {
+    filter: drop-shadow(0 0 12px oklch(0.82 0.18 195 / 0.6));
+  }
+  .glow-cyan-lg {
+    filter: drop-shadow(0 0 24px oklch(0.82 0.18 195 / 0.5))
+      drop-shadow(0 0 48px oklch(0.82 0.18 195 / 0.25));
+  }
+  .card-surface {
+    @apply bg-card border border-border rounded-2xl;
+  }
+  .radial-glow {
+    background: radial-gradient(
+      ellipse 80% 50% at 50% 0%,
+      oklch(0.82 0.18 195 / 0.08) 0%,
+      transparent 70%
+    );
+  }
+}
